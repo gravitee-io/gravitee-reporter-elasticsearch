@@ -1,3 +1,10 @@
+## [7.4.9](https://github.com/gravitee-io/gravitee-reporter-elasticsearch/compare/7.4.8...7.4.9) (2026-12-23)
+
+
+### Bug Fixes
+
+* bump reporter-common to 2.0.3 (APIM-16947) ([f8e7995](https://github.com/gravitee-io/gravitee-reporter-elasticsearch/commit/f8e7995538c22c794348849402fc046eea7fd1bb))
+
 ## [7.4.8](https://github.com/gravitee-io/gravitee-reporter-elasticsearch/compare/7.4.7...7.4.8) (2026-10-06)
 
 
